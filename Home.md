@@ -1,4 +1,5 @@
 Welcome to the tape wiki!
 
-目录Index
-- 常见问题 FAQ
+## 目录Index
+- [常见问题 FAQ](FAQ)
+- [最佳实践Best Practice](Best-Practice)
