@@ -4,3 +4,7 @@
 A：We use logrus for logging, which can be set with env var `export TAPE_LOGLEVEL=debug`, 
  It could be one of (`warn` by default):  `panic`, `fatal`, `error`, `warn`, `warning`, `info`, `debug`, `trace`
 
+**Q：测出来的Fabric网络TPS异常低**
+
+A： 有很多因素都会影响网络TPS，**Tape不负责调试网络**，不过通常可以尝试做出以下的调整
+- Increase number of messages per block in your channel configuration
