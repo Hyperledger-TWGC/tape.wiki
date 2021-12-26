@@ -1,8 +1,1 @@
-- 支持随机参数
-- 部分代码重构
-- 部分指针优化
-- #173
-- #56
-- #200
-- #ci中添加了有关内存泄露检测和部分benchmark测试
-- #174 draft
+https://github.com/Hyperledger-TWGC/tape/issues?q=is%3Aopen+is%3Aissue+label%3Aalpha
