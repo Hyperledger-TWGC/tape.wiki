@@ -1,1 +1,0 @@
-https://github.com/Hyperledger-TWGC/tape/issues?q=is%3Aopen+is%3Aissue+label%3Aalpha
