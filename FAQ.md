@@ -32,3 +32,7 @@ A: https://github.com/Hyperledger-TWGC/tape/issues/231
 **Q:Transaction only succeed once in a single tape experiment**
 
 A: https://github.com/Hyperledger-TWGC/tape/issues/229
+
+**Q: `rpc error: code = Unavailable desc = `
+
+A: this kind of error is from GRPC connection, please check your server log. And as it's network issue... it's hard for tape maintainer to help you debug it.
