@@ -36,3 +36,8 @@ A: https://github.com/Hyperledger-TWGC/tape/issues/229
 **Q:Error msg as `rpc error: code = Unavailable desc = `**
 
 A: this kind of error is from GRPC connection, please check your server log. And as it's network issue... it's hard for tape maintainer to help you debug it.
+
+**Q: Network issue or cert issue.
+
+A: In most case, TLS configuration is owned by user. Just point out how to configuration for Tape as usage guide.
+As for Tape maintainer can't touch user's network or key settings.
